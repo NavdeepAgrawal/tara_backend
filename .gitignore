@@ -1,0 +1,13 @@
+# Node artifact files
+/node_modules
+
+# Build output
+dist/
+
+# Environment variables
+/environment/ # Ignore the whole environment folder
+
+# Package files
+*.jar
+package-lock.json
+config.bat
